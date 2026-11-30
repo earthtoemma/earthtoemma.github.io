@@ -15,19 +15,27 @@ a:active {
     cursor:grabbing;
     color: #b7ffb5;
 }
-.header {
-    color: #ffffd5;
-    background-color: #693072;
-    font-size: 12 px;
-    text-align: left;
-    text-decoration: none;
-    font-family: "Open Sans"
+.navbar {
+    display: none;
+    width: 100vw;
+    height: 100 vw;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    z-index: 1;
 }
-.header {
-    display: flex;
-    flex-direction: row;
-    justify-content: start;
-    gap: 32px;
+.hamburger {
+    color:#693072;
+    font-size: 20px;
+}
+.closex {
+    font-size: 40px;
+    color:#FFFFD5;
+    position: absolute;
+    top: 20px;
+    bottom: 20px;
 }
 .title {
     font-size: large;
@@ -38,6 +46,17 @@ a:active {
 .hero-image {
     width:100vw
 }
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Creates two equal-width columns */
+    align-items: center;
+    gap: 20px;
+  }
+
+  .grid-container img {
+    width: 100%;
+    height: auto;
+  }
 .dragonflyprint {
     width: 100vw;
 }
@@ -56,6 +75,37 @@ a:active {
 .circusbook {
     width: 100vw;
 }
+.EmmaHeadshot {
+    max-width: 300px;    /* Prevents the image from taking over the row */
+    height: auto;
+}
+.container {
+      display: flex;
+      align-items: center; /* Vertically centers the text with the image */
+      gap: 20px;           /* Adds space between the image and text */
+    }
+
+    .container .ComplexStillLife {
+      max-width: 300px;    /* Prevents the image from taking over the row */
+      height: auto;
+    }
+
+    .container .springtime {
+      max-width: 300px;    /* Prevents the image from taking over the row */
+      height: auto;
+    }
+    .container .circusbook {
+      max-width: 600px;    /* Prevents the image from taking over the row */
+      height: auto;
+    }
+    .container .CheckValvePromo {
+      max-width: 600px;    /* Prevents the image from taking over the row */
+      height: auto;
+    }
+    .container .Brochure-Mockup {
+      max-width: 600px;    /* Prevents the image from taking over the row */
+      height: auto;
+    }
 h2 {
     font-family: "Princess Sofia"; 
     font-size: 36px;
@@ -128,13 +178,6 @@ h4 {
     flex-direction: column;
     gap: 8px;
 }
-@media screen and (min-width:320px) {
-    .container {
-        display: flex;
-        flex-direction: row;
-        gap: 1.5rem;
-    }
-}
 .hero-background {
     background: url('./assets/hero-image.jpg');
     background-repeat: no-repeat;
@@ -149,4 +192,36 @@ h4 {
 }
 .top-ruffle {
     background-color: #693072;
+}
+@media screen and (min-width:768px) {
+    .hamburger {
+        display: none;
+    }
+    .closex {
+        display: none;
+    }
+    .container {
+        display: flex;
+        flex-direction: row;
+        gap: 1.5rem;
+    }
+    .navbar {
+        display: flex;
+        position: relative;
+        width: auto;
+        height: auto;
+        top: auto;
+        bottom: auto;
+        right: auto;
+        left: auto;
+        color: #ffffd5;
+        background-color: #693072;
+        font-size: 12 px;
+        text-align: left;
+        text-decoration: none;
+        font-family: "Open Sans";
+        flex-direction: row;
+        justify-content: start;
+        gap: 32px;
+    }
 }

@@ -12,6 +12,15 @@
         <link rel="stylesheet" href="https://use.typekit.net/gkx2ysg.css">
         <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Princess+Sofia&display=swap" rel="stylesheet">
         <link href="https://fonts.adobe.com/fonts/remedy#fonts-section" rel="stylesheet">
+            <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+            <script>
+            $("document").ready(
+             function() {
+            $(".hamburger").click(() => $(".navbar").slideToggle());
+            $(".closex").click(() => $(".navbar").fadeOut());
+             }
+           )
+</script>
     </head>
     <br/>
     <body>
@@ -69,13 +78,15 @@
 <path d="M1 6.99992C1 7.30444 1.33013 8.75824 2.16675 10.6942C3.22903 13.1524 4.64166 15.0713 6.40383 17.1727C8.1076 19.2044 10.03 20.8373 11.325 21.8303C12.5008 22.732 15.4903 24.1675 19.6871 25.9864C22.6709 27.2797 25.2027 27.6536 27.9742 27.9223C29.5308 28.0731 31.4089 28.0067 33.9771 27.7008C36.5452 27.3948 39.7506 26.7884 42.4305 26.0259C47.2489 24.6549 49.4838 23.3205 49.8761 23.0736C50.8474 22.4621 52.1081 21.2931 54.3435 18.8761C56.5625 16.4769 57.2232 15.4071 58.2033 14.1596C58.7813 13.4239 59.544 12.1059 60.2279 10.784C60.7177 9.92001 61.2081 8.98924 61.6199 8.23068C61.7104 8.03752 61.7814 7.85224 62 7.13221" stroke="#FFFFD5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M62 6.99992C62 7.30444 62.3355 8.75824 63.1859 10.6942C64.2656 13.1524 65.7014 15.0713 67.4924 17.1727C69.2241 19.2044 71.1781 20.8373 72.4943 21.8303C73.6894 22.732 76.7279 24.1675 80.9934 25.9864C84.0261 27.2797 86.5995 27.6536 89.4164 27.9223C90.9985 28.0732 92.9075 28.0067 95.5177 27.7008C98.1279 27.3949 101.386 26.7884 104.11 26.0259C109.007 24.6549 111.279 23.3205 111.677 23.0736C112.665 22.4621 113.946 21.2931 116.218 18.8761C118.473 16.4769 119.145 15.4071 120.141 14.1596C120.729 13.4239 121.504 12.1059 122.199 10.784C122.697 9.92001 123.195 8.98925 123.614 8.23069C123.706 8.03753 123.778 7.85225 124 7.13222" stroke="#FFFFD5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
             </svg> </div>
-        <div class="header">
+        <div class="navbar">
         <h2><a href="../index.html" >Emma Leger</a></h2>
            <p><a href="/about/">about</a></p>
-           <p><a href="/brochures/">brochures</a></p>
-           <p><a href="/books/">books</a></p>
+           <p><a href="/undergrad/">undergrad</a></p>
+           <p><a href="/explorations/">explorations</a></p>
            <p><a href="/redesigns/">redesigns</a></p>
+           <div class="closex">&#x2715;</div>
         </div>
+            <div class="hamburger">&#9776</div>
         </header>
          <div class="hero-background">
                     <div class="hero">designing everywhere, learning from everything</div>
@@ -162,7 +173,7 @@
                 </defs>
                 </svg>
             </a>
-            <a href="https://www.instagram.com/emmarleger/" target=”_blank” rel=”noopenernoreferrer”></p>
+            <a href="https://www.instagram.com/emmaportfolio.io/" target=”_blank” rel=”noopenernoreferrer”></p>
                 <svg width="72" height="73" viewBox="0 0 72 73" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
                 <rect width="72" height="73" fill="url(#pattern0_40_102)"/>
                 <defs>
