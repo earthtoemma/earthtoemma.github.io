@@ -15,6 +15,10 @@ a:active {
     cursor:grabbing;
     color: #b7ffb5;
 }
+.headerlinks {
+    font-size: 24px;
+    gap: 64px;
+}
 .navbar {
     display: none;
     width: 100vw;
@@ -31,6 +35,7 @@ a:active {
     font-size: 20px;
 }
 .closex {
+    display:block;
     font-size: 40px;
     color:#FFFFD5;
     position: absolute;
@@ -44,7 +49,8 @@ a:active {
     font-style: normal;
 }
 .hero-image {
-    width:100vw
+    width:auto;
+    height:20px;
 }
 .grid-container {
     display: grid;
@@ -57,55 +63,99 @@ a:active {
     width: 100%;
     height: auto;
   }
+.projectname-description{
+    display: flex;
+    gap: 20px;
+    margin-bottom: 80px;
+}
+.projecttitle {
+    font-size: 32px;
+    min-width:300px;
+}
 .dragonflyprint {
     width: 100vw;
 }
-.awcbrochure {
-    width: 100vw;
+.brochure {
+    height: 420px;
+    width: auto;
 }
-.awcpromo {
- width: 100vw;
-}
-.scopebrochure {
-    width: 100vw;
+.awclinkedin {
+    height: 280px;
+    width: auto;
 }
 .waterbook {
-    width:100vw;
+    height:500px;
+    width:auto;
 }
 .circusbook {
-    width: 100vw;
+    height:400px;
+    width: auto;
+}
+.flirtinis {
+    height: 520px;
+    width: auto;
+}
+.eternalsunshine-poster-mockup {
+    height:400px;
+    width: auto;
+}
+.es-detail1{
+    height:400px;
+    width: auto;
+}
+.es-detail{
+    height:400px;
+    width: auto;
+}
+.urbanmobility{
+    height:280px;
+    width:auto;
+}
+.container .ComplexStillLife {
+    max-height: 500px;    /* Prevents the image from taking over the row */
+    width: auto;
+    }
+.complexstilllife-detail{
+    height: 340px;
+    width: auto;
+}
+.zine {
+    height:220px;
+    width:auto;
 }
 .EmmaHeadshot {
-    max-width: 300px;    /* Prevents the image from taking over the row */
-    height: auto;
+    height:440px;
+    width:auto;
 }
 .container {
       display: flex;
       align-items: center; /* Vertically centers the text with the image */
       gap: 20px;           /* Adds space between the image and text */
     }
-
-    .container .ComplexStillLife {
-      max-width: 300px;    /* Prevents the image from taking over the row */
-      height: auto;
+.springtime {
+        height: 500px;
+        width: auto;
     }
-
-    .container .springtime {
-      max-width: 300px;    /* Prevents the image from taking over the row */
-      height: auto;
+.spring {
+        height: 500px;
+        width: auto;
     }
-    .container .circusbook {
+.springweaving {
+        height: 500px;
+        width: auto;
+    }
+.fearisaninvitation {
+        height: 445px;
+        width:auto;
+    }
+.circusbook {
       max-width: 600px;    /* Prevents the image from taking over the row */
       height: auto;
     }
-    .container .CheckValvePromo {
-      max-width: 600px;    /* Prevents the image from taking over the row */
-      height: auto;
-    }
-    .container .Brochure-Mockup {
-      max-width: 600px;    /* Prevents the image from taking over the row */
-      height: auto;
-    }
+.sweetboy-mockup {
+    height:440px;
+    width:auto;
+}
 h2 {
     font-family: "Princess Sofia"; 
     font-size: 36px;
@@ -126,9 +176,7 @@ h6 {
     font-size: 12 px;
     text-align: left;
     text-decoration: none;
-    font-family: "Open Sans"
-}
-.footer {
+    font-family: "Open Sans";
     display: flex;
     flex-direction: row;
     justify-content: start;
@@ -163,6 +211,8 @@ h4 {
     border-radius: 3rem;
     width: 150px;
     height: 30px;
+    font-size: 24px;
+    padding: 8px;
 }
 .button:hover {
     cursor: pointer;
@@ -182,6 +232,7 @@ h4 {
     background: url('./assets/hero-image.jpg');
     background-repeat: no-repeat;
     background-size: 100%;
+    height: 10px;
     padding: 20rem;
 }
 .hero-message {
@@ -193,7 +244,7 @@ h4 {
 .top-ruffle {
     background-color: #693072;
 }
-@media screen and (min-width:768px) {
+@media screen and (min-width:1200px) {
     .hamburger {
         display: none;
     }
@@ -221,7 +272,27 @@ h4 {
         text-decoration: none;
         font-family: "Open Sans";
         flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: 32px;
+        padding: 0px 124px; /*0px 64px;*/
+    }
+    .pages {
+        display: flex;
+        flex-direction: row;
+        gap: 16px;
+    }
+    .footer {
+        color: #ffffd5;
+        background-color: #693072;
+        font-size: 12 px;
+        text-align: left;
+        text-decoration: none;
+        font-family: "Open Sans";
+        display: flex;
+        flex-direction: row;
         justify-content: start;
+        align-items: center;
         gap: 32px;
     }
 }
