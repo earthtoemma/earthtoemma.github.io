@@ -4,7 +4,6 @@
         <title>
             Emma Leger's Portfolio
         </title>
-                <!--this is the font pasted-->
         <link rel="stylesheet" href="./style.css" />
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,8 +15,8 @@
             <script>
             $("document").ready(
              function() {
-            $(".hamburger").click(() => $(".navbar").slideToggle());
-            $(".closex").click(() => $(".navbar").fadeOut());
+            $(".hamburger").click(() => $(".pages").slideToggle());
+            $(".closex").click(() => $(".pages").fadeOut());
              }
            )
 </script>
@@ -87,8 +86,8 @@
                 <p><a href="/redesigns/" class="headerlinks">redesigns</a></p>
                 <div class="closex">&#x2715;</div>
             </div>
+            <div class="hamburger">&#9776;</div>
         </div>
-            <div class="hamburger">&#9776</div>
         </header>
     </br>
         <svg width="auto" height="16" viewBox="0 0 auto 16" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -97,7 +96,7 @@
         </svg>
     <div class="hero-background">
             <div class="hero">created to create.</div>
-            <p style="text-align: center;"> <a href="/about/" target="_blank" class="button">take a peek</a></p>
+            <p style="text-align: center;"> <a href="/undergrad/" target="_blank" class="button">take a peek</a></p>
     </div>
             <svg width="auto" height="16" viewBox="0 0 auto 16" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M1872 2.00012C424.407 2.00005 22.1695 2.00003 2.00003 2.00003" stroke-width="4" stroke-linecap="round" stroke="#3B004B"/>
@@ -168,37 +167,40 @@
 <path d="M62 6.99992C62 7.30444 62.3355 8.75824 63.1859 10.6942C64.2656 13.1524 65.7014 15.0713 67.4924 17.1727C69.2241 19.2044 71.1781 20.8373 72.4943 21.8303C73.6894 22.732 76.7279 24.1675 80.9934 25.9864C84.0261 27.2797 86.5995 27.6536 89.4164 27.9223C90.9985 28.0732 92.9075 28.0067 95.5177 27.7008C98.1279 27.3949 101.386 26.7884 104.11 26.0259C109.007 24.6549 111.279 23.3205 111.677 23.0736C112.665 22.4621 113.946 21.2931 116.218 18.8761C118.473 16.4769 119.145 15.4071 120.141 14.1596C120.729 13.4239 121.504 12.1059 122.199 10.784C122.697 9.92001 123.195 8.98925 123.614 8.23069C123.706 8.03753 123.778 7.85225 124 7.13222" stroke="#FFFFD5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
             </svg> </div>
         <div class ="footer">
-        <h2><a href="../index.html" >Emma Leger</a></h2>
-        <h6><a href="../about/" >about</a></h6>
-        <h6><a href="../brochures/" >brochures</a></h6>
-        <h6><a href="../books/" >books</a></h6>
-        <a href="../redesigns/" >redesigns</a></h6>
-            <a href="https://www.linkedin.com/in/emma-leger-/" target=”_blank” rel=”noopenernoreferrer”></p>
-                <svg width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-                <rect width="72" height="72" fill="url(#pattern0_40_100)"/>
-                <defs>
-                <pattern id="pattern0_40_100" patternContentUnits="objectBoundingBox" width="1" height="1">
-                <use xlink:href="#image0_40_100" transform="translate(-0.125 -0.125) scale(0.0138889)"/>
-                </pattern>
-                <image id="image0_40_100" width="90" height="90" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFoAAABaCAYAAAA4qEECAAAACXBIWXMAAAsTAAALEwEAmpwYAAAFRElEQVR4nO2d22sfRRTHB6zW4g0E8Y5KvaD4VBXBCxZRwQdviLfWorHWlxZjLfoofaq1T7Hgv+CLUG8PFYX2zRuRNNk5mxpoq0Vbtc1FRJpgko/MzqIlze/32+5tZvc3XxgIyW93z3wyv905M+ecVSooKCgoKCgoKCgoKCgom4BzILoLZCPoXaA/AT0GcghkCmQubebnQ/ZvyWfes8eM3WnOkfFy/SUYvQbiN0A+B/0nCMWangH5DGQQfrxa9bPg6CqQDaC/Ar1QHG5H6POgvwR5EY6cr/pFoC+0I03/Wh3cjtD/ANkOhy5RbRUMnwvyFshk/YDPaJOgtxmbVJsEcj/oyAPAS0f4QZCHVNNl7omgPwC96B5qR9jGtt0wsVI1UTB+Pehv3YOUrMB/AH2japLM17GcaZrUDXsG9IOqCYL4KdCn3EOTvM04Q88pnwX6tWrnxFLXyF4AvUn5KJAnrXPgGpKUCFueVT7J3NdAz7qHI2W3OYgeUT4I5KZmPvgk68iegWi1Y8gTK+20yDUMqRr2sNN5tnVGXEOQutpuR5DjB3J6fH+BHoLoMYjugehpkA/99h6TUb0I+j4HC0Ra5zD4OIzfsvw59QsNgD0G+1fUCDpZhctj7IYe5/3IPcyesLfWBHn8ovxLnfrS7ufWA+5B9uzDCbOmXgNoeTu/kUdXdT93/Lx7kJlgb6tj++m3/AZGa7ufX7/fENDHKt0Ws3t8hQz8utN8FOLbQf52DzFzX9ZXCNpspBY28BvrstunN+grQF4HmXYP76zaFxWGBJS5MqcXmjWCz7B/HuIrKwCdxF140EHxqOktFYA2wS2uOyaeNb2nZMj7V6TRP4UMU9n+obmOtUsC/wE4lq7DPAr6Npi4zHqz0bWg14HsKwn2VKnhZ2ksXGHDVOWgk6ikXVmmXiCvgPxTvF/jd2TlmKXzGxsCeku909Xk2zNwNtfsYZAZJb6D1rncYnOfLdivnXmu28EY+dR30HkF0a0FR/THJRojo20FbQTyXYF+jaiyBPpIU0CTrMfoTSA7zMZCxmtuLzCiD2e1LYMh+mQTQJNsFMvPS7zPwQz9e7wA6BOqLKXRO00AvW8ZEKfMekr34+KbC4CezcqxFaBh7PLOW2H6pe7HGofGC9D+3zpA7u4C450e/TvPk1uH/sl/0NHaLtfekfe6NT8M/Z/e4Qx0qdM7/x0W3I3oPX3mgkeuRvS7WTm2ZFEpcjWiX87KsSXLpJEj0PGarBwz5mcX3zxV7QM9XXreeZpbHUBT4VZWashgAC1LQW9WZQvGryqao6JaBTrZNuu6hpJbaZWAAJqk7VVVqegem2oVaL1OVZzbnbv8g2oP6OO9ImNdBqHTnqbfrBSyBX3gAhuM3beQT9YSiG5hm6IirjssrlrPrbGSQ8TkQB+O5qj2qjUmFcz/LCopE/KiiYaqFfL/sE3llr4BPeQE8mkpysPuIUjV7Xuzr+gMtIUdrS4jpBd/2zQcvEH5IOssNLrqDB3aHMQPK58E8kQLC6M8o3yUjXlrRamfeYhfVT4rLfnT4NuInvWuxE+P0j9NfEBO98ru9U4g19nkTefwso7kYeclfYrNs41T47MHmRQ8GXI+Ty7PXZdSwspKbqMQ3avaJGyu4lY/llgTGwZrrSZTt0jWs5NC3b84gPy7TaOYuFj1i7DbYutNlYBqHZ3k3HttxmwflZ5fTqZKgEnGNKlk6dsoigKesufSmysLCWi6SMLP4jVpCvHONOFyJH09yORprweZTH83kn7GfHbAHhteDxIUFBQUFBQUFBQUFKSy6l9goRlAHC/hSAAAAABJRU5ErkJggg=="/>
-                </defs>
-                </svg>
-            </a>
-            <a href="https://www.instagram.com/emmaportfolio.io/" target=”_blank” rel=”noopenernoreferrer”></p>
-                <svg width="72" height="73" viewBox="0 0 72 73" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-                <rect width="72" height="73" fill="url(#pattern0_40_102)"/>
-                <defs>
-                <pattern id="pattern0_40_102" patternContentUnits="objectBoundingBox" width="1" height="1">
-                <use xlink:href="#image0_40_102" transform="matrix(0.0128086 0 0 0.0126332 -0.0763889 -0.0684931)"/>
-                </pattern>
-                <image id="image0_40_102" width="90" height="90" preserveAspectRatio="none" xlink:href="data:image/png;base64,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"/>
-                </defs>
-                </svg>
-            </a>
-        <br/>
-        <h6>Emma Leger copyright © 2026</h6>
+            <h2><a href="../index.html" >Emma Leger</a></h2>
+            <div class="footer-pages">
+                <p><a href="/about/" class="headerlinks">about</a></p>
+                <p><a href="/undergrad/" class="headerlinks">undergrad</a></p>
+                <p><a href="/explorations/" class="headerlinks">explorations</a></p>
+                <p><a href="/redesigns/" class="headerlinks">redesigns</a></p>
+                <a href="https://www.linkedin.com/in/emma-leger-/" target=”_blank” rel=”noopenernoreferrer”>
+                    <svg width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                    <rect width="72" height="72" fill="url(#pattern0_40_100)"/>
+                    <defs>
+                    <pattern id="pattern0_40_100" patternContentUnits="objectBoundingBox" width="1" height="1">
+                    <use xlink:href="#image0_40_100" transform="translate(-0.125 -0.125) scale(0.0138889)"/>
+                    </pattern>
+                    <image id="image0_40_100" width="90" height="90" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFoAAABaCAYAAAA4qEECAAAACXBIWXMAAAsTAAALEwEAmpwYAAAFRElEQVR4nO2d22sfRRTHB6zW4g0E8Y5KvaD4VBXBCxZRwQdviLfWorHWlxZjLfoofaq1T7Hgv+CLUG8PFYX2zRuRNNk5mxpoq0Vbtc1FRJpgko/MzqIlze/32+5tZvc3XxgIyW93z3wyv905M+ecVSooKCgoKCgoKCgoKCgom4BzILoLZCPoXaA/AT0GcghkCmQubebnQ/ZvyWfes8eM3WnOkfFy/SUYvQbiN0A+B/0nCMWangH5DGQQfrxa9bPg6CqQDaC/Ar1QHG5H6POgvwR5EY6cr/pFoC+0I03/Wh3cjtD/ANkOhy5RbRUMnwvyFshk/YDPaJOgtxmbVJsEcj/oyAPAS0f4QZCHVNNl7omgPwC96B5qR9jGtt0wsVI1UTB+Pehv3YOUrMB/AH2japLM17GcaZrUDXsG9IOqCYL4KdCn3EOTvM04Q88pnwX6tWrnxFLXyF4AvUn5KJAnrXPgGpKUCFueVT7J3NdAz7qHI2W3OYgeUT4I5KZmPvgk68iegWi1Y8gTK+20yDUMqRr2sNN5tnVGXEOQutpuR5DjB3J6fH+BHoLoMYjugehpkA/99h6TUb0I+j4HC0Ra5zD4OIzfsvw59QsNgD0G+1fUCDpZhctj7IYe5/3IPcyesLfWBHn8ovxLnfrS7ufWA+5B9uzDCbOmXgNoeTu/kUdXdT93/Lx7kJlgb6tj++m3/AZGa7ufX7/fENDHKt0Ws3t8hQz8utN8FOLbQf52DzFzX9ZXCNpspBY28BvrstunN+grQF4HmXYP76zaFxWGBJS5MqcXmjWCz7B/HuIrKwCdxF140EHxqOktFYA2wS2uOyaeNb2nZMj7V6TRP4UMU9n+obmOtUsC/wE4lq7DPAr6Npi4zHqz0bWg14HsKwn2VKnhZ2ksXGHDVOWgk6ikXVmmXiCvgPxTvF/jd2TlmKXzGxsCeku909Xk2zNwNtfsYZAZJb6D1rncYnOfLdivnXmu28EY+dR30HkF0a0FR/THJRojo20FbQTyXYF+jaiyBPpIU0CTrMfoTSA7zMZCxmtuLzCiD2e1LYMh+mQTQJNsFMvPS7zPwQz9e7wA6BOqLKXRO00AvW8ZEKfMekr34+KbC4CezcqxFaBh7PLOW2H6pe7HGofGC9D+3zpA7u4C450e/TvPk1uH/sl/0NHaLtfekfe6NT8M/Z/e4Qx0qdM7/x0W3I3oPX3mgkeuRvS7WTm2ZFEpcjWiX87KsSXLpJEj0PGarBwz5mcX3zxV7QM9XXreeZpbHUBT4VZWashgAC1LQW9WZQvGryqao6JaBTrZNuu6hpJbaZWAAJqk7VVVqegem2oVaL1OVZzbnbv8g2oP6OO9ImNdBqHTnqbfrBSyBX3gAhuM3beQT9YSiG5hm6IirjssrlrPrbGSQ8TkQB+O5qj2qjUmFcz/LCopE/KiiYaqFfL/sE3llr4BPeQE8mkpysPuIUjV7Xuzr+gMtIUdrS4jpBd/2zQcvEH5IOssNLrqDB3aHMQPK58E8kQLC6M8o3yUjXlrRamfeYhfVT4rLfnT4NuInvWuxE+P0j9NfEBO98ru9U4g19nkTefwso7kYeclfYrNs41T47MHmRQ8GXI+Ty7PXZdSwspKbqMQ3avaJGyu4lY/llgTGwZrrSZTt0jWs5NC3b84gPy7TaOYuFj1i7DbYutNlYBqHZ3k3HttxmwflZ5fTqZKgEnGNKlk6dsoigKesufSmysLCWi6SMLP4jVpCvHONOFyJH09yORprweZTH83kn7GfHbAHhteDxIUFBQUFBQUFBQUFKSy6l9goRlAHC/hSAAAAABJRU5ErkJggg=="/>
+                    </defs>
+                    </svg>
+                </a>
+                <a href="https://www.instagram.com/emmaportfolio.io/" target=”_blank” rel=”noopenernoreferrer”>
+                    <svg width="72" height="73" viewBox="0 0 72 73" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                    <rect width="72" height="73" fill="url(#pattern0_40_102)"/>
+                    <defs>
+                    <pattern id="pattern0_40_102" patternContentUnits="objectBoundingBox" width="1" height="1">
+                    <use xlink:href="#image0_40_102" transform="matrix(0.0128086 0 0 0.0126332 -0.0763889 -0.0684931)"/>
+                    </pattern>
+                    <image id="image0_40_102" width="90" height="90" preserveAspectRatio="none" xlink:href="data:image/png;base64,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"/>
+                    </defs>
+                    </svg>
+                </a>
+                <br/>
+                <h6>Emma Leger copyright © 2026</h6>
+            </div>
         </div>
-        <div class="top-ruffle"> <svg width="auto" height="31" viewBox="0 0 auto 31" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <div class="top-ruffle">
+            <svg width="auto" height="31" viewBox="0 0 auto 31" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M62.0002 30C62.0002 29.6665 61.6701 28.0742 60.8335 25.9539C59.7712 23.2616 58.3586 21.1599 56.5964 18.8584C54.8926 16.6331 52.9702 14.8448 51.6752 13.7571C50.4994 12.7696 47.5099 11.1974 43.3132 9.20525C40.3294 7.78884 37.7975 7.3793 35.026 7.08504C33.4694 6.91978 31.5913 6.99257 29.0232 7.32762C26.4551 7.66268 23.2496 8.32693 20.5698 9.16205C15.7513 10.6636 13.5164 12.1251 13.1242 12.3955C12.1528 13.0652 10.8922 14.3455 8.65671 16.9928C6.43776 19.6205 5.77708 20.7921 4.79695 22.1584C4.21892 22.9642 3.45629 24.4077 2.77232 25.8555C2.28254 26.8018 1.79217 27.8212 1.38033 28.652C1.28984 28.8636 1.21889 29.0665 1.00024 29.8551" stroke="#FFFFD5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M62.0002 30C62.0002 29.6665 62.3195 28.0742 63.1287 25.9539C64.1562 23.2616 65.5225 21.1599 67.2269 18.8584C68.8748 16.6331 70.7342 14.8448 71.9867 13.7571C73.124 12.7696 76.0155 11.1974 80.0746 9.20525C82.9606 7.78884 85.4094 7.3793 88.0901 7.08504C89.5956 6.91978 91.4122 6.99257 93.8961 7.32762C96.38 7.66268 99.4804 8.32693 102.072 9.16205C106.733 10.6636 108.894 12.1251 109.274 12.3955C110.213 13.0652 111.433 14.3455 113.595 16.9928C115.741 19.6205 116.38 20.7921 117.328 22.1584C117.887 22.9642 118.625 24.4077 119.286 25.8555C119.76 26.8018 120.234 27.8212 120.633 28.652C120.72 28.8636 120.789 29.0665 121 29.8551" stroke="#FFFFD5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M121 30C121 29.6665 121.32 28.0742 122.129 25.9539C123.156 23.2616 124.523 21.1599 126.227 18.8584C127.875 16.6331 129.734 14.8448 130.987 13.7571C132.124 12.7696 135.015 11.1974 139.075 9.20525C141.961 7.78884 144.409 7.3793 147.09 7.08504C148.596 6.91978 150.412 6.99257 152.896 7.32762C155.38 7.66268 158.48 8.32693 161.072 9.16205C165.733 10.6636 167.894 12.1251 168.274 12.3955C169.213 13.0652 170.433 14.3455 172.595 16.9928C174.741 19.6205 175.38 20.7921 176.328 22.1584C176.887 22.9642 177.625 24.4077 178.286 25.8555C178.76 26.8018 179.234 27.8212 179.633 28.652C179.72 28.8636 179.789 29.0665 180 29.8551" stroke="#FFFFD5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -249,6 +251,7 @@
 <path d="M1322 24C1322 23.6665 1322.32 22.0742 1323.13 19.9539C1324.16 17.2616 1325.52 15.1599 1327.23 12.8584C1328.87 10.6331 1330.73 8.84479 1331.99 7.75714C1333.12 6.76958 1336.02 5.19741 1340.07 3.20525C1342.96 1.78884 1345.41 1.3793 1348.09 1.08505C1349.6 0.919783 1351.41 0.99257 1353.9 1.32763C1356.38 1.66269 1359.48 2.32694 1362.07 3.16205C1366.73 4.66361 1368.89 6.1251 1369.27 6.39553C1370.21 7.06524 1371.43 8.34553 1373.59 10.9928C1375.74 13.6205 1376.38 14.7921 1377.33 16.1585C1377.89 16.9642 1378.62 18.4077 1379.29 19.8555C1379.76 20.8018 1380.23 21.8212 1380.63 22.652C1380.72 22.8636 1380.79 23.0665 1381 23.8551" stroke="#FFFFD5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M1504 24C1504 23.6955 1503.67 22.2417 1502.83 20.3057C1501.77 17.8475 1500.36 15.9286 1498.6 13.8272C1496.89 11.7955 1494.97 10.1626 1493.68 9.16956C1492.5 8.26787 1489.51 6.83242 1485.31 5.01349C1482.33 3.72025 1479.8 3.34632 1477.03 3.07765C1475.47 2.92676 1473.59 2.99321 1471.02 3.29914C1468.46 3.60506 1465.25 4.21155 1462.57 4.97405C1457.75 6.34504 1455.52 7.67943 1455.12 7.92635C1454.15 8.53782 1452.89 9.70679 1450.66 12.1238C1448.44 14.523 1447.78 15.5928 1446.8 16.8403C1446.22 17.576 1445.46 18.894 1444.77 20.2159C1444.28 21.0799 1443.79 22.0107 1443.38 22.7692C1443.29 22.9624 1443.22 23.1477 1443 23.8677" stroke="#FFFFD5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M1443 24C1443 23.6955 1442.66 22.2417 1441.81 20.3057C1440.73 17.8475 1439.3 15.9286 1437.51 13.8272C1435.78 11.7955 1433.82 10.1626 1432.51 9.16956C1431.31 8.26787 1428.27 6.83242 1424.01 5.01349C1420.97 3.72025 1418.4 3.34632 1415.58 3.07765C1414 2.92676 1412.09 2.99321 1409.48 3.29914C1406.87 3.60506 1403.61 4.21155 1400.89 4.97405C1395.99 6.34504 1393.72 7.67943 1393.32 7.92635C1392.34 8.53782 1391.05 9.70679 1388.78 12.1238C1386.53 14.523 1385.86 15.5928 1384.86 16.8403C1384.27 17.576 1383.5 18.894 1382.8 20.2159C1382.3 21.0799 1381.81 22.0107 1381.39 22.7692C1381.29 22.9624 1381.22 23.1477 1381 23.8677" stroke="#FFFFD5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg> </div>
+            </svg>
+        </div>
     </body>
 </html>
